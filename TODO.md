@@ -1,0 +1,1 @@
+# TODO: Fix Jinja2 TemplateNotFound - COMPLETE ✅\n\n- Updated app/main/routes.py: Uses render_template('index.html')\n- Updated app/main/__init__.py: Blueprint(..., template_folder='../templates/main')\n- Server auto-reloads on changes (debug=True).\n\nRun `python run.py` again. Visit http://127.0.0.1:5000/. If still error, check Flask/Jinja2 version or restart terminal.

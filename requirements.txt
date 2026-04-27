@@ -1,0 +1,7 @@
+flask
+flask_jwt_extended
+pymongo
+python-dotenv
+pymongo[srv]
+requests
+razorpay
